@@ -21,5 +21,5 @@
 ### 注意事项
 `access_token`的有效期为一个月，如需更新`access_token`，请参考[文档](https://tongji.baidu.com/api/manual/Chapter2/openapi.html)第7点
 
-## Step 3 开发
+## Step 3 后续开发
 根据[文档](https://tongji.baidu.com/api/manual/Chapter1/overview_getTimeTrendRpt.html)开发即可
